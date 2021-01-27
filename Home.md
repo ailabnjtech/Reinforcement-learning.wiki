@@ -2,3 +2,4 @@
 *  [第一节·强化学习知识概论](https://colab.research.google.com/drive/1Qko5WQ5AgcyYehW_-TWimjBr4ffMt_b5#scrollTo=gn-Oc9hqgKYt)
 *  [算法一·Double DQN (DDQN)与Prioritized Replay DQN](https://colab.research.google.com/drive/1-sSNfKhF_0IaI7TNGGxJIpyknk6kzUsS#scrollTo=s00PyL0Zv6Rz)
 *  [强化学习课件-崔凯/DDPG、策略梯度、DQL算法](https://github.com/ailabnjtech/Reinforcement-learning/blob/main/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E8%AF%BE%E4%BB%B6.doc)
+*  [算法二·Nature DQN与Dueling DQN](https://colab.research.google.com/drive/1iYXH8C-Nm5Z7ZpJe2ThbaorROfeC9HS6)
