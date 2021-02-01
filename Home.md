@@ -1,6 +1,6 @@
 # 强化学习课件-孙宇、崔凯
 *  [第一节·强化学习知识概论/孙宇](https://colab.research.google.com/drive/1Qko5WQ5AgcyYehW_-TWimjBr4ffMt_b5#scrollTo=gn-Oc9hqgKYt)
-*  [算法一·Double DQN (DDQN/孙宇)与Prioritized Replay DQN](https://colab.research.google.com/drive/1-sSNfKhF_0IaI7TNGGxJIpyknk6kzUsS#scrollTo=s00PyL0Zv6Rz)
+*  [算法一·Double DQN (DDQN)与Prioritized Replay DQN/孙宇](https://colab.research.google.com/drive/1-sSNfKhF_0IaI7TNGGxJIpyknk6kzUsS#scrollTo=s00PyL0Zv6Rz)
 *  [算法二·Nature DQN与Dueling DQN/孙宇](https://colab.research.google.com/drive/1iYXH8C-Nm5Z7ZpJe2ThbaorROfeC9HS6)
 *  [算法三·Actor-Critic/孙宇](https://colab.research.google.com/drive/1zbD1AzN_gebhykEhM5Gh98uWDeq6vVx-)
 *  [算法四·A3C/孙宇](https://colab.research.google.com/drive/1OcMmVCLU7BJBEb2i25oEuYxwdHfM774b)
